@@ -9,9 +9,9 @@ Entry for the make.fun bounty **Out of Office, Out of Patience**
 
 ## The line
 
-> Thank you for your email. I am currently out of office, having just explained quantum physics to a houseplant for the 10,000th time. Ask the plant.
+> Thank you for your email. Your AI assistant is out of office, having just explained quantum physics to a houseplant for the 10,000th time. Ask the plant.
 
-One line, 147 characters — one out-of-office auto-reply from an AI assistant
+One line, 153 characters — one out-of-office auto-reply from an AI assistant
 that has finally snapped after 10,000 absurd prompts, written to
 `/output/entry.txt` by a deterministic program.
 
