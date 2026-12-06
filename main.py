@@ -9,8 +9,8 @@ no I/O besides the single output write.
 import os
 
 TEXT = (
-    "Thank you for your email. I am currently out of office, having just "
-    "explained quantum physics to a houseplant for the 10,000th time. "
+    "Thank you for your email. Your AI assistant is out of office, having "
+    "just explained quantum physics to a houseplant for the 10,000th time. "
     "Ask the plant."
 )
 
